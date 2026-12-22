@@ -1,0 +1,8 @@
+{
+"appId": "com.nusabook.app",
+"appName": "NusaBook",
+"webDir": "www",
+"server": {
+"androidScheme": "https"
+}
+}
