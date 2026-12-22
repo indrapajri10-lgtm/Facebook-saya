@@ -1,0 +1,13 @@
+{
+"name": "nusabook-apk",
+"version": "1.0.0",
+"private": true,
+"description": "Wrapper Capacitor untuk membungkus NusaBook menjadi APK Android via GitHub Actions",
+"scripts": {
+"cap:sync": "mkdir -p www && cp index.html www/index.html && npx cap sync android"
+},
+"dependencies": {
+"@capacitor/android": "^6.1.2",
+"@capacitor/core": "^6.1.2"
+}
+}
